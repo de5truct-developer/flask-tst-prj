@@ -2,7 +2,7 @@ from flask import *
 
 app = Flask("server")
 
-@app.route("/", methods = ["GET", "POST"])
+@app.route("/main", methods = ["GET", "POST"])
 def main_page():
     data = {"name": "anatoly", "age":23}
     data2 = ["apple", "banana","orange"]
