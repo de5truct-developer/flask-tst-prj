@@ -6,7 +6,7 @@ app = Flask("server")
 def main_page():
     data = {"name": "anatoly", "age":23}
     data2 = ["apple", "banana","orange"]
-    return "hello"
+    return render_template("index.html")
 
 
 app.run()
